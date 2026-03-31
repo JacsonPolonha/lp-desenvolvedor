@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Ferreira — Desenvolvedor &amp; Designer</title>
+  <meta name="description" content="Portfólio de Alex Ferreira, desenvolvedor full-stack e designer de experiências digitais baseado no Brasil." />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Alex Ferreira — Desenvolvedor & Designer" />
+  <meta property="og:description" content="Portfólio de Alex Ferreira, desenvolvedor full-stack e designer de experiências digitais." />
+  <meta property="og:type"        content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets — ordem importa: base → componentes → responsive -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- Cursor personalizado (oculto em touch via CSS) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="header">
+    <div class="container nav-inner">
+
+      <a href="#hero" class="logo">A<span>.</span>Ferreira</a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#about">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projetos</a>
+        <a href="#experience">Experiência</a>
+        <a href="#contact">Contato</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">Vamos conversar ↗</a>
+
+      <button
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+    <a href="#about">Sobre</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projetos</a>
+    <a href="#experience">Experiência</a>
+    <a href="#contact" class="mobile-cta">Contato</a>
+  </nav>
+
+  <!-- ===================== MAIN ===================== -->
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" aria-label="Introdução">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="hero-eyebrow reveal">Disponível para projetos</p>
+        <h1 class="hero-title reveal d1">
+          Criando<br>
+          <em>experiências</em><br>
+          digitais.
+        </h1>
+        <p class="hero-desc reveal d2">
+          Desenvolvedor full-stack e designer de interfaces com foco em produtos que combinam beleza e funcionalidade. De ideia ao deploy.
+        </p>
+        <div class="hero-actions reveal d3">
+          <a href="#projects" class="btn-primary">Ver projetos ↓</a>
+          <a href="#contact"  class="btn-ghost">Entre em contato</a>
+        </div>
+      </div>
+      <span class="hero-scroll" aria-hidden="true">scroll</span>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-label="Sobre mim">
+      <div class="container">
+        <div class="about-grid">
+
+          <div>
+            <span class="section-label reveal">Sobre mim</span>
+            <h2 class="section-title reveal d1">
+              Código com propósito,<br>design com <em style="font-style:italic;color:var(--accent)">alma.</em>
+            </h2>
+            <p class="about-text reveal d2">
+              Sou Alex, desenvolvedor full-stack baseado em Curitiba com mais de 6 anos de experiência criando produtos digitais que as pessoas realmente querem usar.
+            </p>
+            <p class="about-text reveal d3">
+              Minha abordagem une engenharia sólida com senso estético apurado — porque um bom produto precisa funcionar bem <em>e</em> ser bonito. Trabalho de ponta a ponta: estratégia, design, código e publicação.
+            </p>
+            <div class="about-stats">
+              <div class="stat-card reveal d2">
+                <div class="stat-num">6+</div>
+                <div class="stat-label">Anos de experiência</div>
+              </div>
+              <div class="stat-card reveal d3">
+                <div class="stat-num">40+</div>
+                <div class="stat-label">Projetos entregues</div>
+              </div>
+              <div class="stat-card reveal d4">
+                <div class="stat-num">18</div>
+                <div class="stat-label">Clientes satisfeitos</div>
+              </div>
+              <div class="stat-card reveal d5">
+                <div class="stat-num">∞</div>
+                <div class="stat-label">Cafés consumidos</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual reveal-right">
+            <div class="avatar-frame">
+              <div class="avatar-placeholder" aria-hidden="true">AF</div>
+            </div>
+            <div class="avatar-badge">📍 Curitiba, BR</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" aria-label="Habilidades técnicas">
+      <div class="container">
+        <div class="skills-header">
+          <span class="section-label reveal">Stack técnica</span>
+          <h2 class="section-title reveal d1">Ferramentas que<br>domino.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- data-width define o preenchimento da barra (0 a 1) -->
+          <div class="skill-card reveal d1">
+            <div class="skill-icon" aria-hidden="true">⚡</div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-level">Avançado · ES2023+</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de JavaScript">
+              <div class="skill-bar-fill" data-width="0.95"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d2">
+            <div class="skill-icon" aria-hidden="true">⚛️</div>
+            <div class="skill-name">React / Next.js</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de React/Next.js">
+              <div class="skill-bar-fill" data-width="0.92"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d3">
+            <div class="skill-icon" aria-hidden="true">🟢</div>
+            <div class="skill-name">Node.js</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de Node.js">
+              <div class="skill-bar-fill" data-width="0.88"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d4">
+            <div class="skill-icon" aria-hidden="true">🔷</div>
+            <div class="skill-name">TypeScript</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de TypeScript">
+              <div class="skill-bar-fill" data-width="0.90"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d1">
+            <div class="skill-icon" aria-hidden="true">🎨</div>
+            <div class="skill-name">CSS / Tailwind</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de CSS/Tailwind">
+              <div class="skill-bar-fill" data-width="0.96"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d2">
+            <div class="skill-icon" aria-hidden="true">🐍</div>
+            <div class="skill-name">Python</div>
+            <div class="skill-level">Intermediário</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de Python">
+              <div class="skill-bar-fill" data-width="0.75"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d3">
+            <div class="skill-icon" aria-hidden="true">🗄️</div>
+            <div class="skill-name">PostgreSQL</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de PostgreSQL">
+              <div class="skill-bar-fill" data-width="0.85"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d4">
+            <div class="skill-icon" aria-hidden="true">☁️</div>
+            <div class="skill-name">AWS / DevOps</div>
+            <div class="skill-level">Intermediário</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de AWS/DevOps">
+              <div class="skill-bar-fill" data-width="0.72"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d1">
+            <div class="skill-icon" aria-hidden="true">🖌️</div>
+            <div class="skill-name">Figma / UI Design</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de Figma">
+              <div class="skill-bar-fill" data-width="0.88"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d2">
+            <div class="skill-icon" aria-hidden="true">🔀</div>
+            <div class="skill-name">Git / GitHub</div>
+            <div class="skill-level">Avançado</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de Git">
+              <div class="skill-bar-fill" data-width="0.94"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d3">
+            <div class="skill-icon" aria-hidden="true">🐳</div>
+            <div class="skill-name">Docker</div>
+            <div class="skill-level">Intermediário</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de Docker">
+              <div class="skill-bar-fill" data-width="0.78"></div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal d4">
+            <div class="skill-icon" aria-hidden="true">◈</div>
+            <div class="skill-name">GraphQL</div>
+            <div class="skill-level">Intermediário</div>
+            <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Nível de GraphQL">
+              <div class="skill-bar-fill" data-width="0.80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-label="Projetos">
+      <div class="container">
+        <div class="projects-header">
+          <div>
+            <span class="section-label reveal">Portfólio</span>
+            <h2 class="section-title reveal d1">Projetos<br>selecionados.</h2>
+          </div>
+          <a href="#contact" class="btn-ghost reveal d2">Ver todos ↗</a>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Projeto 1 — Destaque -->
+          <article class="project-card project-featured reveal-left">
+            <div class="project-thumb">
+              <div class="project-thumb-inner" aria-hidden="true">01</div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">Stripe</span>
+              </div>
+              <h3 class="project-title">Plataforma SaaS de gestão financeira</h3>
+              <p class="project-desc">Dashboard completo para controle de fluxo de caixa, relatórios automatizados e integração com bancos via Open Finance.</p>
+              <a href="#" class="project-link">Ver projeto →</a>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project-card reveal d2">
+            <div class="project-thumb">
+              <div class="project-thumb-inner" aria-hidden="true">02</div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">React Native</span>
+                <span class="project-tag">Node.js</span>
+              </div>
+              <h3 class="project-title">App de delivery local</h3>
+              <p class="project-desc">App mobile para conectar restaurantes e clientes com rastreio em tempo real.</p>
+              <a href="#" class="project-link">Ver projeto →</a>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card reveal d3">
+            <div class="project-thumb">
+              <div class="project-thumb-inner" aria-hidden="true">03</div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">Figma</span>
+                <span class="project-tag">Design System</span>
+              </div>
+              <h3 class="project-title">Design System enterprise</h3>
+              <p class="project-desc">Sistema de design com 80+ componentes para equipes de 30 devs.</p>
+              <a href="#" class="project-link">Ver projeto →</a>
+            </div>
+          </article>
+
+          <!-- Projeto 4 — Full width -->
+          <article class="project-card project-card-wide reveal d2" style="grid-column: 1 / -1;">
+            <div class="full-card-inner">
+              <div class="project-thumb">
+                <div class="project-thumb-inner" aria-hidden="true">04</div>
+              </div>
+              <div class="project-info">
+                <div class="project-tags">
+                  <span class="project-tag">Python</span>
+                  <span class="project-tag">FastAPI</span>
+                  <span class="project-tag">ML</span>
+                </div>
+                <h3 class="project-title">Motor de recomendação com IA</h3>
+                <p class="project-desc">API de recomendação personalizada com ML que aumentou o CTR em 34% para e-commerce de moda.</p>
+                <a href="#" class="project-link">Ver projeto →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" aria-label="Experiência e formação">
+      <div class="container">
+        <span class="section-label reveal">Trajetória</span>
+        <h2 class="section-title reveal d1" style="margin-bottom:3rem">Experiência &amp;<br>formação.</h2>
+
+        <div class="exp-layout">
+
+          <!-- Timeline profissional -->
+          <div>
+            <p class="exp-section-label reveal">Experiência profissional</p>
+            <ol class="timeline">
+              <li class="timeline-item reveal d1">
+                <div class="timeline-date">2022 — Presente</div>
+                <div class="timeline-role">Lead Frontend Engineer</div>
+                <div class="timeline-company">Contoso Digital · Curitiba, PR</div>
+                <div class="timeline-desc">Liderança de squad frontend de 5 pessoas, arquitetura de micro-frontends com Next.js e melhoria de performance em 60%.</div>
+              </li>
+              <li class="timeline-item reveal d2">
+                <div class="timeline-date">2020 — 2022</div>
+                <div class="timeline-role">Full-Stack Developer</div>
+                <div class="timeline-company">Acme Startups · Remoto</div>
+                <div class="timeline-desc">Desenvolvimento de MVPs para startups em seed. Stack principal: React, Node.js, PostgreSQL e AWS.</div>
+              </li>
+              <li class="timeline-item reveal d3">
+                <div class="timeline-date">2018 — 2020</div>
+                <div class="timeline-role">Front-End Developer</div>
+                <div class="timeline-company">Agência Nexus · São Paulo, SP</div>
+                <div class="timeline-desc">Desenvolvimento de landing pages, e-commerces e integrações com CMS para clientes corporativos.</div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Educação -->
+          <div>
+            <p class="exp-section-label reveal d1">Formação acadêmica</p>
+            <ul class="edu-list">
+              <li class="edu-card reveal d2">
+                <div class="edu-year">2016 — 2020</div>
+                <div class="edu-degree">Bacharelado em Ciência da Computação</div>
+                <div class="edu-institution">Universidade Federal do Paraná — UFPR</div>
+              </li>
+              <li class="edu-card reveal d3">
+                <div class="edu-year">2021</div>
+                <div class="edu-degree">Especialização em UX/UI Design</div>
+                <div class="edu-institution">Escola de Design Interaction — EDI</div>
+              </li>
+              <li class="edu-card reveal d4">
+                <div class="edu-year">2023</div>
+                <div class="edu-degree">AWS Certified Solutions Architect</div>
+                <div class="edu-institution">Amazon Web Services</div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-label="Depoimentos">
+      <div class="container">
+        <div class="testimonials-header">
+          <span class="section-label reveal">Depoimentos</span>
+          <h2 class="section-title reveal d1">O que dizem<br>sobre meu trabalho.</h2>
+        </div>
+
+        <ul class="testimonials-grid">
+          <li class="testimonial-card reveal d1">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">Alex entregou o projeto no prazo e com qualidade excepcional. A atenção ao detalhe no design é impressionante — os usuários adoraram a nova interface.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">MR</div>
+              <div>
+                <div class="author-name">Marina Rocha</div>
+                <div class="author-role">CPO · Contoso Digital</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="testimonial-card reveal d2">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">Trabalhar com o Alex foi transformador para nossa startup. Ele não só codou — pensou junto no produto, sugeriu melhorias e nos ajudou a escalar.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">BL</div>
+              <div>
+                <div class="author-name">Bruno Lima</div>
+                <div class="author-role">Founder · FintechBR</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="testimonial-card reveal d3">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">Profissional raro que domina tanto código quanto design. O design system que ele criou economizou meses de trabalho para o nosso time.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CA</div>
+              <div>
+                <div class="author-name">Carolina Andrade</div>
+                <div class="author-role">Design Lead · Nexus Agency</div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-label="Contato">
+      <div class="container">
+        <div class="contact-header">
+          <span class="section-label reveal">Contato</span>
+          <h2 class="section-title reveal d1">
+            Vamos construir<br>algo <em style="font-style:italic;color:var(--accent)">juntos?</em>
+          </h2>
+        </div>
+
+        <div class="contact-layout">
+
+          <div class="reveal-left">
+            <p class="contact-info-text">
+              Estou aberto a novas oportunidades, projetos freelance e colaborações. Se você tem uma ideia ou um projeto, me manda uma mensagem!
+            </p>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:alex@exemplo.com.br" class="contact-link-item">
+                  <span class="contact-link-icon" aria-hidden="true">✉</span>
+                  alex@exemplo.com.br
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/alexferreira" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                  <span class="contact-link-icon" aria-hidden="true">in</span>
+                  /in/alexferreira
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/alexferreira" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                  <span class="contact-link-icon" aria-hidden="true">⌥</span>
+                  github.com/alexferreira
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/5541999999999" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                  <span class="contact-link-icon" aria-hidden="true">📱</span>
+                  +55 41 9 9999-9999
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="reveal-right">
+            <form class="contact-form" id="contactForm" novalidate aria-label="Formulário de contato">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="name">Nome <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="text" id="name" name="name" placeholder="Seu nome" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">E-mail <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="subject">Assunto</label>
+                <input class="form-input" type="text" id="subject" name="subject" placeholder="Sobre o projeto..." />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message">Mensagem <span aria-hidden="true">*</span></label>
+                <textarea class="form-textarea" id="message" name="message" placeholder="Conta mais sobre o que você precisa..." required></textarea>
+              </div>
+              <button type="submit" class="form-submit">Enviar mensagem ↗</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2024 Alex Ferreira. Feito com ❤ e muito café.</p>
+      <nav class="footer-socials" aria-label="Links sociais">
+        <a href="https://github.com"   target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com"  target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Toast de feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+  <!-- JavaScript — carregado no final do body para não bloquear render -->
+  <script src="script/main.js"></script>
+
+</body>
+</html>
