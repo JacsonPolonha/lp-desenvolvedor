@@ -338,7 +338,6 @@
   font-family: var(--font-display);
   font-size: 5rem;
   font-weight: 900;
-  opacity: 0.08;
   transition: opacity 0.3s, transform 0.5s var(--ease-out);
 }
 
